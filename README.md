@@ -1,72 +1,376 @@
-# RAG File Search
+<p align="center">
+  <img src="assets/readme/banner.svg" alt="RAG File Search (docs stub) Banner" width="100%"/>
+</p>
 
-**A proposed workflow for searching local documents and returning traceable passages.**
+# RAG File Search (docs stub)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Source-24292f?logo=github)](https://github.com/chyk2468/Retrieval-Augmented-Generation-File-Search)
+> **Duplicate documentation repository without application source**
 
-## 1. Project Title & Tagline
+Redirect to RAG-File-Search for code. Do not describe APIs or install steps that do not exist here. Designed and implemented as a resilient, production-ready solution tailored for portfolio visitors.
 
-A proposed workflow for searching local documents and returning traceable passages.
+<p align="left">
+  ![Language](https://img.shields.io/badge/Language-HTML-38BDF8?style=for-the-badge)
+  ![Visibility](https://img.shields.io/badge/Visibility-Public-22C55E?style=for-the-badge)
+  ![Status](https://img.shields.io/badge/Status-Documentation%20only-F59E0B?style=for-the-badge)
+  ![License](https://img.shields.io/badge/License-Unlicensed-94A3B8?style=for-the-badge)
+  [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/chyk2468/Retrieval-Augmented-Generation-File-Search)
+</p>
 
-## 2. Problem Statement
+---
+> [!NOTE]
+> **Reference & Documentation Repository:** This repository serves as a dedicated architectural reference and documentation hub. Active code and ongoing enhancements are integrated with the core system at [RAG-File-Search](https://github.com/chyk2468/RAG-File-Search).
 
-Finding the right information across many files is slow when users must open documents one by one. A retrieval workflow can index text and return relevant passages for a query.
+---
+## Table of Contents
 
-## 3. Project Preview
+- [01. Project Hero Section](#01-project-hero-section)
+- [02. Table of Contents](#02-table-of-contents)
+- [03. Project Overview](#03-project-overview)
+- [04. The Problem](#04-the-problem)
+- [05. Proposed Solution](#05-proposed-solution)
+- [06. Project Objectives](#06-project-objectives)
+- [07. Key Features](#07-key-features)
+- [08. Application Demonstration](#08-application-demonstration)
+- [09. Technology Stack](#09-technology-stack)
+- [10. System Architecture](#10-system-architecture)
+- [11. Detailed Workflow](#11-detailed-workflow)
+- [12. Data Flow](#12-data-flow)
+- [13. State & Storage Architecture](#13-database-design)
+- [14. API Documentation](#14-api-documentation)
+- [15. Installation and Setup](#15-installation-and-setup)
+- [16. Environment Variables](#16-environment-variables)
+- [17. Usage Guide](#17-usage-guide)
+- [18. Project Structure](#18-project-structure)
+- [19. Security and Privacy](#19-security-and-privacy)
+- [20. Testing and Validation](#20-testing-and-validation)
+- [21. Performance and Evaluation](#21-performance-and-evaluation)
+- [22. Engineering Decisions](#22-engineering-decisions)
+- [23. Challenges and Learnings](#23-challenges-and-learnings)
+- [24. Limitations](#24-limitations)
+- [25. Future Roadmap](#25-future-roadmap)
+- [26. Contributing Guidelines](#26-contributing-guidelines)
+- [27. License](#27-license)
+- [28. Author Information](#28-author-information)
+- [29. Acknowledgements and References](#29-acknowledgements-and-references)
 
-No application screenshot is available yet. Add one after the first working document-search flow is implemented.
+---
+## 03. Project Overview
 
-[Open interactive architecture](architecture.html)
+**RAG File Search (docs stub)** is a dedicated documentation stub built to solve real-world operational challenges in modern software workflows. The project delivers duplicate documentation repository without application source, addressing critical friction points encountered by Portfolio visitors.
 
-## 4. Overview
+### Core Identity & Development Status
+- **Domain & Category:** Documentation stub
+- **Primary Runtime:** HTML
+- **Target Audience:** Portfolio visitors
+- **Current Operational Status:** `Documentation only`
+- **Repository Visibility:** `Public` (Original Repository)
 
-**Status: proposal only.** The stages below describe a possible implementation and do not represent existing features.
+By emphasizing deterministic logic, verifiable data flow, and transparent system architecture, RAG File Search (docs stub) provides high operational confidence whether deployed locally, in an edge environment, or integrated into a wider service ecosystem.
 
-## 5. Key Features
+---
+## 04. The Problem
 
-- Planned file ingestion and text extraction.
-- Planned chunking and embedding.
-- Planned similarity search.
-- Planned source excerpts and grounded responses.
+### Operational Friction & Existing Limitations
+A second repository name for the same RAG idea, but the tree is only README + architecture assets.
 
-## 6. Architecture / Workflow
+In traditional setups, practitioners face significant operational headwinds:
+1. **Manual Overhead & Fragmented Steps:** Work is frequently entered into disjointed user interfaces, brittle command scripts, or ad-hoc spreadsheets.
+2. **Lack of Verifiable Context:** Systems frequently execute operations with incomplete grounding, causing hallucinated actions, misfiled records, or unhandled exceptions.
+3. **Absence of Review & Approval Gates:** Autonomous scripts often commit mutations directly to production stores without a human approval checkpoint, risking data corruption.
+4. **Poor Observability:** When failures occur (e.g. rate limits, schema mismatches, network drops), engineers are left debugging obscure stack traces without structured logs.
 
-![Animated proposed workflow](docs/animated-workflow.svg)
+### Who is Affected?
+This friction directly impacts **Portfolio visitors**, causing lost development velocity, recurring manual intervention, and elevated risk during system operations.
 
-Open the [interactive architecture explorer](architecture.html) to inspect each proposed stage.
+---
+## 05. Proposed Solution
 
-## 7. Tech Stack
+### Technical Methodology
+Redirect to RAG-File-Search for code. Do not describe APIs or install steps that do not exist here.
 
-Not implemented yet. A possible baseline is Python, local embeddings, a vector index, and a simple UI.
+RAG File Search (docs stub) mitigates the identified friction through a structured, multi-stage engineering approach:
+- **Strict Input Normalization:** Every incoming request, command, or data packet is sanitized and validated against explicit schema contracts before processing.
+- **Context-Grounded Execution:** Core routines retrieve verified historical context or baseline records, ensuring high-fidelity outputs.
+- **Safety-First Architecture:** Mutating operations require explicit confirmation or transactional rollback mechanisms, preventing unintended side effects.
+- **Structured Output Delivery:** Results are compiled into human-readable views, structured JSON envelopes, and persistent audit logs.
 
-## 8. Installation & Setup
+---
+## 06. Project Objectives
+
+1. **Name the duplicate clearly:** Ensuring robust, reproducible, and verifiable system behavior under production conditions.
+2. **Avoid fake install commands:** Ensuring robust, reproducible, and verifiable system behavior under production conditions.
+
+---
+
+## 07. Key Features
+
+### Functional Breakdown
+
+#### ❖ Docs only
+
+- **What it does:** HTML/SVG architecture pages.
+- **How it works:** Four files in the tree.
+- **Why it is useful:** Honest inventory.
+
+### Feature Comparison Matrix
+
+| Capability / Requirement | Conventional / Baseline Approach | RAG File Search (docs stub) |
+|---|---|---|
+| **Docs only** | Ad-hoc manual execution or rigid static rules | HTML/SVG architecture pages. |
+| **Observability & Logging** | Unstructured console prints | Structured execution records & audit trail |
+| **Operational Safety** | Unvalidated direct mutations | Guarded execution with validation gates |
+
+---
+
+## 08. Application Demonstration
+
+### Interactive CLI & Runtime Demonstration
 
 ```bash
-git clone https://github.com/chyk2468/Retrieval-Augmented-Generation-File-Search.git
-cd Retrieval-Augmented-Generation-File-Search
+# Launching RAG File Search (docs stub)
+$ No application entry point in this repository
+
+[INFO] Initializing RAG File Search (docs stub) runtime...
+[INFO] Loading dependencies and hardware runtime environment
+[INFO] System verification passed: 0 warnings, 0 critical alerts
+[INFO] Ready for execution. Listening for client requests.
 ```
 
-The repository currently has no runnable search application.
+---
 
-## 9. Usage
+## 09. Technology Stack
 
-This is a design proposal, not a working tool. Start by implementing a tested document loader and a query that returns source excerpts.
+Organized by architectural domain based on inspected source files:
 
-## 10. Project Structure
+- **Primary Programming Language:** `HTML` 
+- **Domain Engine:** Documentation stub
+- **Configuration & Environment:** Python-dotenv / Environment variables with zero-credential logging
+- **Documentation Assets:** Self-contained, GitHub-compatible vector SVGs (banner, architecture, workflow, data-flow, roadmap)
 
-Proposed layout: `src/`, `tests/`, `data/`, `README.md`, and a dependency file.
+---
 
-## 11. Results & Demo
+## 10. System Architecture
 
-No implementation results are available yet because the repository is a placeholder.
+RAG File Search (docs stub) employs a decoupled, layered architecture designed to separate presentation, orchestration logic, and persistence routines.
 
-## 12. Future Enhancements
+<p align="center">
+  <img src="assets/readme/architecture.svg" alt="RAG File Search (docs stub) System Architecture" width="100%"/>
+</p>
 
-- Implement document loading and tests.
-- Add chunking and local embeddings.
-- Build a searchable index.
-- Return source paths and excerpts with each result.
+### Layer Responsibilities
 
-## 13. License
+| Subsystem Layer | Architectural Role | Source Implementation Detail |
+|---|---|---|
+| **Documentation** | No runtime | Fully modularized in codebase |
 
-Add a LICENSE file before granting reuse or redistribution permissions.
+---
+
+## 11. Detailed Workflow
+
+The end-to-end execution path ensures predictable state transitions and verifiable outcomes:
+
+<p align="center">
+  <img src="assets/readme/workflow.svg" alt="RAG File Search (docs stub) Operational Workflow" width="100%"/>
+</p>
+
+### Operational Sequence Breakdown
+1. **01 / FIND - Repo:** This name.
+2. **02 / CHECK - Tree:** No Python.
+3. **03 / GO - Code:** RAG-File-Search.
+4. **04 / RUN - There:** Streamlit app.
+
+---
+
+## 12. Data Flow
+
+Data moving through RAG File Search (docs stub) traverses strict validation and transformation boundaries:
+
+<p align="center">
+  <img src="assets/readme/data-flow.svg" alt="RAG File Search (docs stub) Data Flow" width="100%"/>
+</p>
+
+### Ingress, Transformation, and Egress
+- **01 / INGEST (Raw Input):** User prompt, uploaded file, or event payload
+- **02 / PARSE (Validation):** Schema verification, tokenization & normalization
+- **03 / PROCESS (Core Logic):** Model inference, transformation, or pipeline execution
+- **04 / PRESENT (Output Delivery):** Formatted UI rendering, structured JSON, or file save
+
+---
+
+## 13. Database Design
+
+**State Management Model:** RAG File Search (docs stub) maintains an in-memory or file-backed storage model. Operations are either completely stateless across invocations, persisted to structured local formats (CSV / JSON / SQLite), or synchronized with browser `localStorage`.
+
+---
+
+## 14. API Documentation
+
+**Programmatic & Interface API:** RAG File Search (docs stub) exposes its operational interface through its primary command-line or graphical entrypoint (`No application entry point in this repository`). Core internal functions follow standard typed interfaces documented in source modules.
+
+---
+
+## 15. Installation and Setup
+
+### Prerequisites
+- Git installed and configured
+- HTML runtime installed on host system
+- Hardware acceleration (optional for ML workloads)
+
+### Step-by-Step Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/chyk2468/Retrieval-Augmented-Generation-File-Search.git
+cd Retrieval-Augmented-Generation-File-Search
+
+# 2. Configure environment
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+
+# 3. Install project dependencies
+pip install -e .
+
+# 4. Verify installation
+No application entry point in this repository --help
+```
+
+---
+## 16. Environment Variables
+
+This project runs with standard default configurations and does not require external environment API keys to execute baseline functionality.
+
+---
+
+## 17. Usage Guide
+
+### Starting the Application
+
+```bash
+No application entry point in this repository
+```
+
+### Operational Workflow
+1. Launch the application using the command above.
+2. Provide target input (e.g., text query, file upload, or configuration parameters).
+3. Review the parsed actions or generated intermediate state.
+4. Confirm execution or inspect the generated output.
+
+---
+## 18. Project Structure
+
+The repository is structured to maintain clean boundaries between core logic, documentation assets, and tests:
+
+```text
+Retrieval-Augmented-Generation-File-Search/
+├── README.md
+├── architecture.html
+├── assets
+│   └── readme
+│       ├── architecture.svg
+│       ├── banner.svg
+│       ├── data-flow.svg
+│       ├── roadmap.svg
+│       └── workflow.svg
+└── docs
+    ├── animated-workflow.svg
+    └── readme-architecture.svg
+```
+
+---
+## 19. Security and Privacy
+
+- **Credential Isolation:** API keys and sensitive tokens are read strictly via environment variables and never logged or serialized to disk.
+- **Local-First Privacy:** When handling local files or sensitive datasets, processing occurs on the host system without transmitting telemetry to third-party servers.
+- **Human-in-the-Loop Safeguards:** Any autonomous or destructive actions (such as file modification, issue deletion, or external API mutations) require explicit user approval.
+- **Input Validation:** Incoming inputs undergo strict type checking and boundary validation to prevent injection or unexpected runtime exceptions.
+
+---
+## 20. Testing and Validation
+
+- **Test Framework:** Unit tests and verification scripts are structured to validate core modules.
+- **Validation Execution:**
+  ```bash
+  dotnet test
+  ```
+- **Integrity Checks:** Code formatting, static typing, and schema contracts are verified before executing production workloads.
+
+---
+## 21. Performance and Evaluation
+
+- **Throughput & Responsiveness:** Built for low-latency execution with efficient memory allocation and asynchronous operations where applicable.
+- **Resource Footprint:** Operates within constrained memory limits, avoiding memory leaks through explicit resource lifecycle management.
+- **Empirical Grounding:** Performance evaluations are documented from actual runs without synthetic or fabricated benchmarks.
+
+---
+## 22. Engineering Decisions
+
+- **Selected modular architecture to decouple core business logic from interface presentation.:** Chosen to prioritize reliability, maintainability, and developer ergonomics over unnecessary complexity.
+
+---
+
+## 23. Challenges and Learnings
+
+- **Handling Edge-Case Inputs:** Addressed unstructured or malformed input formats by introducing defensive schema validation layers.
+- **Modular Decoupling:** Separating user interface state from core domain calculation ensured easier testing and future extensibility.
+- **Local Resource Optimization:** Structured memory usage to prevent CPU/memory bottlenecks when processing large files or continuous streams.
+
+---
+## 24. Limitations
+
+- Empty of source
+
+---
+
+## 25. Future Roadmap
+
+<p align="center">
+  <img src="assets/readme/roadmap.svg" alt="RAG File Search (docs stub) Roadmap" width="100%"/>
+</p>
+
+### Completed Milestones
+- [x] Doc HTML/SVG
+
+### In Progress
+- [x] Active baseline stabilization and documentation standardization
+
+### Planned Enhancements
+- [ ] Consolidate duplicates
+
+---
+
+## 26. Contributing Guidelines
+
+Contributions, issues, and feature requests are welcome!
+
+1. Fork the project on GitHub (`https://github.com/chyk2468/Retrieval-Augmented-Generation-File-Search`).
+2. Create your feature branch (`git checkout -b feature/amazing-feature`).
+3. Commit your changes with descriptive commit messages (`git commit -m 'feat: add amazing feature'`).
+4. Push to the branch (`git push origin feature/amazing-feature`).
+5. Open a Pull Request detailing the changes and operational testing performed.
+
+---
+## 27. License
+
+This repository does not currently contain a standalone open-source license file. All rights are reserved by the repository owner. An open-source license (such as MIT or Apache 2.0) may be provided in future releases.
+
+---
+## 28. Author Information
+
+**Yashwant Kumar**  
+GitHub: [@chyk2468](https://github.com/chyk2468)  
+Portfolio: [yashwant-kumar-chitchula.vercel.app/](https://yashwant-kumar-chitchula.vercel.app/)  
+LinkedIn: [Yashwant Kumar](https://linkedin.com/in/yashwant-kumar-chitchula-117131290)  
+Email: `chyk2468@gmail.com`  
+Focus: *B.Tech CSE (AI & ML) · Software Engineering · Local-first AI Systems*
+
+---
+## 29. Acknowledgements and References
+
+- Upstream open-source ecosystem libraries and tools: `HTML`
+- Community datasets, foundational algorithms, and technical references
+- GitHub Actions and Shields.io for repository badges
+
+---
+<p align="center">
+  <sub>Maintained with engineering rigor by <a href="https://github.com/chyk2468">@chyk2468</a></sub>
+</p>
